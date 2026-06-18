@@ -1,11 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albumsito</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0f0f23">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 </head>
 <body>
-    
+  <header>
+    <h1>Albumsito</h1>
+    <span id="stats">— / —</span>
+  </header>
+
+  <main>
+    <div class="controls">
+      <input
+        type="search"
+        id="search"
+        placeholder="Buscar (ej: ARG1, Messi...)"
+        autocomplete="off"
+        autocorrect="off"
+        spellcheck="false"
+      >
+      <div class="row">
+        <div class="filters">
+          <button class="filter active" data-filter="todas">Todas</button>
+          <button class="filter" data-filter="tengo">Tengo</button>
+          <button class="filter" data-filter="falta">Falta</button>
+        </div>
+        <select id="section-filter">
+          <option value="">Todas las secciones</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="grid"></div>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>

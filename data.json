@@ -1,0 +1,4972 @@
+[
+  {
+    "id": "00",
+    "nombre": "WE ARE PANINI",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC1",
+    "nombre": "FWC 1",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC2",
+    "nombre": "FWC 2",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC3",
+    "nombre": "FWC 3",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC4",
+    "nombre": "FWC 4",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC5",
+    "nombre": "FWC 5",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC6",
+    "nombre": "FWC 6",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC7",
+    "nombre": "FWC 7",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "FWC8",
+    "nombre": "FWC 8",
+    "seccion": "SECCIÓN 1"
+  },
+  {
+    "id": "MEX01",
+    "nombre": "SELECCION MEXICANA DE FÚTBOL",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX02",
+    "nombre": "LUIS MALAGÓN",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX03",
+    "nombre": "JOHAN VÁSQUEZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX04",
+    "nombre": "JORGE SÁNCHEZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX05",
+    "nombre": "CÉSAR MONTES",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX06",
+    "nombre": "JESÚS GALLARDO",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX07",
+    "nombre": "ISRAEL REYES",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX08",
+    "nombre": "DIEGO LAINEZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX09",
+    "nombre": "CARLOS RODRÍGUEZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX10",
+    "nombre": "EDSON ÁLVAREZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX11",
+    "nombre": "ORBELÍN PINEDA",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX12",
+    "nombre": "MARCEL RUÍZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX13",
+    "nombre": "SELECCION MEXICANA DE FÚTBOL",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX14",
+    "nombre": "ERICK SÁNCHEZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX15",
+    "nombre": "HIRVING LOZANO",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX16",
+    "nombre": "SANTIAGO GIMÉNEZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX17",
+    "nombre": "RAÚL JIMÉNEZ",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX18",
+    "nombre": "ALEXIS VEGA",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX19",
+    "nombre": "ROBERTO ALVARADO",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "MEX20",
+    "nombre": "CÉSAR HUERTA",
+    "seccion": "MEXICO"
+  },
+  {
+    "id": "RSA01",
+    "nombre": "SELECCION SUDAFRICANA DE FUTBOL",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA02",
+    "nombre": "RONWEN WILLIAMS",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA03",
+    "nombre": "SIPHO CHAINE",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA04",
+    "nombre": "AUBREY MODIBA",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA05",
+    "nombre": "SAMUKELE KABINI",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA06",
+    "nombre": "MBEKEZLI MBOKAZI",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA07",
+    "nombre": "KHULUMANI NDAMANE",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA08",
+    "nombre": "SIVABONGA NGEZANA",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA09",
+    "nombre": "KHULISO MUDAU",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA10",
+    "nombre": "NKOSINATHI SIBISI",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA11",
+    "nombre": "TEBOHO MOKOENA",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA12",
+    "nombre": "THALENTE MBATHA",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA13",
+    "nombre": "SELECCION SUDAFRICANA DE FUTBOL",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA14",
+    "nombre": "BATHUSI AUBAAS",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA15",
+    "nombre": "VAYA SITHOLE",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA16",
+    "nombre": "SIPHO MBULE",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA17",
+    "nombre": "LYLE FOSTER",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA18",
+    "nombre": "IORAAM RAVNERS",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA19",
+    "nombre": "MOHAU NKOTA",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "RSA20",
+    "nombre": "OSWIN APOLLIS",
+    "seccion": "SUDAFRICA"
+  },
+  {
+    "id": "KOR01",
+    "nombre": "SELECCION NACIONAL DE COREA DEL SUR",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR02",
+    "nombre": "HYEONWOO JO",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR03",
+    "nombre": "SEUNGGYU KIM",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR04",
+    "nombre": "MIJNAE KIM",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR05",
+    "nombre": "YUMIN CHO",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR06",
+    "nombre": "YOUNGWOO SEOL",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR07",
+    "nombre": "HANBEOM LEE",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR08",
+    "nombre": "TAESEOK LEE",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR09",
+    "nombre": "MUYNGJAE LEE",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR10",
+    "nombre": "JAESUNG LEE",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR11",
+    "nombre": "INBEOM HWANG",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR12",
+    "nombre": "KANGIN LEE",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR13",
+    "nombre": "SELECCION NACIONAL DE COREA DEL SUR",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR14",
+    "nombre": "SEUNGHO PAIK",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR15",
+    "nombre": "JENS CASTROP",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR16",
+    "nombre": "DONGGYEONG LEE",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR17",
+    "nombre": "GUESUNG CHO",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR18",
+    "nombre": "HEUNGMIN SON",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR19",
+    "nombre": "HEECHAN HWANG",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "KOR20",
+    "nombre": "HYEONGYU OH",
+    "seccion": "COREA DEL SUR"
+  },
+  {
+    "id": "CZE01",
+    "nombre": "SELECCION NACIONAL DE REPÚBLICA CHECA",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE02",
+    "nombre": "MATEJ KOVAR",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE03",
+    "nombre": "JINDRICH STANEK",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE04",
+    "nombre": "LADISLAV KREJCI",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE05",
+    "nombre": "VLADIMIR COUFAL",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE06",
+    "nombre": "JAROSLAV ZELENY",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE07",
+    "nombre": "TOMAS HOLES",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE08",
+    "nombre": "DAVID ZIMA",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE09",
+    "nombre": "MICHAL SADILEK",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE10",
+    "nombre": "LUKAS PROVOD",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE11",
+    "nombre": "LUKAS CERV",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE12",
+    "nombre": "TOMAS SOUCEK",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE13",
+    "nombre": "SELECCION NACIONAL DE REPÚBLICA CHECA",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE14",
+    "nombre": "PAVEL SULC",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE15",
+    "nombre": "MATEJ VYDRA",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE16",
+    "nombre": "VASIL KUSEJ",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE17",
+    "nombre": "TOMAS CHORY",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE18",
+    "nombre": "VACLAV CHERNY",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE19",
+    "nombre": "ADAM HLOZEK",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CZE20",
+    "nombre": "PATRICK SHICK",
+    "seccion": "REPÚBLICA CHECA"
+  },
+  {
+    "id": "CAN01",
+    "nombre": "SELECCION CANADIENSE DE FÚTBOL",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN02",
+    "nombre": "DAYNE ST. CLAIR",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN03",
+    "nombre": "ALPHONSO DAVIES",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN04",
+    "nombre": "ALISTAIR JOHNSTON",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN05",
+    "nombre": "SAMUEL ADEKUGBE",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN06",
+    "nombre": "RICHIE LARVEA",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN07",
+    "nombre": "DEREK CORNELIUS",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN08",
+    "nombre": "MOISE BOMBITO",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN09",
+    "nombre": "KAMAL MILLER",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN10",
+    "nombre": "STEPHEN EUSTAQUIO",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN11",
+    "nombre": "ISMAEL KONE",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN12",
+    "nombre": "JONATHAN OSORIO",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN13",
+    "nombre": "SELECCION CANADIENSE DE FUTBOL",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN14",
+    "nombre": "JACOB SHAFFELBURG",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN15",
+    "nombre": "MATHIEU CHOINIERE",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN16",
+    "nombre": "NIKO SIGUR",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN17",
+    "nombre": "TAJON BUCHANAN",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN18",
+    "nombre": "LIAM MILLAR",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN19",
+    "nombre": "CYLE LARIN",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "CAN20",
+    "nombre": "JONATHAN DAVID",
+    "seccion": "CANADA"
+  },
+  {
+    "id": "BIH01",
+    "nombre": "SELECCION DE FUTBOL DE BOSNIA HERZEGOVINA",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH02",
+    "nombre": "NIKOLA VASILJ",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH03",
+    "nombre": "AMAR DEDIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH04",
+    "nombre": "SEAD KOLASINAC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH05",
+    "nombre": "TARIK MUHAREMOVIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH06",
+    "nombre": "NIIHAD MUJAKIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH07",
+    "nombre": "NICOLA KATIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH08",
+    "nombre": "AMIR HADZIAHMETOVIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH09",
+    "nombre": "BENJAMIN TAHIROVIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH10",
+    "nombre": "ARMIN GIGOVIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH11",
+    "nombre": "IVAN SUNJIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH12",
+    "nombre": "IVAN BASIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH13",
+    "nombre": "SELECCION DE FUTBOL DE BOSNIA HERZEGOVINA",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH14",
+    "nombre": "DZENIS BURNIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH15",
+    "nombre": "ESMIR BAJRAKTAREVIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH16",
+    "nombre": "AMAR MEMIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH17",
+    "nombre": "ERMEDIN DEMIROVIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH18",
+    "nombre": "EDIN DZEKO",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH19",
+    "nombre": "SAMED BAZDAR",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "BIH20",
+    "nombre": "HARIS TABAKOVIC",
+    "seccion": "BOSNIA HERZEGOVINA"
+  },
+  {
+    "id": "QAT01",
+    "nombre": "SELECCION NACIONAL DE QATAR",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT02",
+    "nombre": "MESHAAL BARSHAM",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT03",
+    "nombre": "SULTAN ALBRAKE",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT04",
+    "nombre": "LUCAS MENDES",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT05",
+    "nombre": "HOMAM AHMED",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT06",
+    "nombre": "BOUALEM KHOUKHI",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT07",
+    "nombre": "PEDRO MIGUEL",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT08",
+    "nombre": "TAREK SALMAN",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT09",
+    "nombre": "MOHAMMED MANNAI",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT10",
+    "nombre": "KARIM BOUDIAF",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT11",
+    "nombre": "ASSIM MADIBO",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT12",
+    "nombre": "HAMED FATEHI",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT13",
+    "nombre": "SELECCION NACIONAL DE QATAR",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT14",
+    "nombre": "MOHAMMED WAAD",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT15",
+    "nombre": "ABDULAZIZ HATEM",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT16",
+    "nombre": "HASSAN AL-HAVDOS",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT17",
+    "nombre": "EDMILSON JUNIOR",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT18",
+    "nombre": "AKRAM HASSAN AFIF",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT19",
+    "nombre": "AHMED AL-GANEHI",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "QAT20",
+    "nombre": "ALMOEZ ALI",
+    "seccion": "QATAR"
+  },
+  {
+    "id": "SUI01",
+    "nombre": "SELECCION NACIONAL DE SUIZA",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI02",
+    "nombre": "GREGOR KOBEL",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI03",
+    "nombre": "YVON MVOGO",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI04",
+    "nombre": "MANUEL AKANJI",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI05",
+    "nombre": "RICARDO RODRIGUEZ",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI06",
+    "nombre": "NICO ELVEDI",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI07",
+    "nombre": "AURELE AMENDA",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI08",
+    "nombre": "SILVAN WIDMER",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI09",
+    "nombre": "GRANIT XHAKA",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI10",
+    "nombre": "DENIS ZAKARIA",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI11",
+    "nombre": "REMO FREULER",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI12",
+    "nombre": "FABIAN RIEDER",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI13",
+    "nombre": "SELECCION NACIONAL DE SUIZA",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI14",
+    "nombre": "AARON JASHARI",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI15",
+    "nombre": "JOHAN MANZAMBI",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI16",
+    "nombre": "MICHEL AEBISCHER",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI17",
+    "nombre": "BREEL EMBOLO",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI18",
+    "nombre": "RUBEN VARGAS",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI19",
+    "nombre": "DAN NDOVE",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "SUI20",
+    "nombre": "ZEKI AMDOUNI",
+    "seccion": "SUIZA"
+  },
+  {
+    "id": "BRA01",
+    "nombre": "SELECCION BRASILEÑA DE FÚTBOL",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA02",
+    "nombre": "ALISSON",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA03",
+    "nombre": "BENTO",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA04",
+    "nombre": "MARQUINOS",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA05",
+    "nombre": "EDER MILITAO",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA06",
+    "nombre": "GABRIEL MAGALHAES",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA07",
+    "nombre": "DANILO",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA08",
+    "nombre": "WESLEY",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA09",
+    "nombre": "LUCAS PAQUETÁ",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA10",
+    "nombre": "CASEMIRO",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA11",
+    "nombre": "BRUNO GUIMARAES",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA12",
+    "nombre": "LUIZ HENRIQUE",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA13",
+    "nombre": "SELECCION BRASILEÑA DE FÚTBOL",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA14",
+    "nombre": "VINICIUS JUNIOR",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA15",
+    "nombre": "RODRYGO",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA16",
+    "nombre": "JOAO PEDRO",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA17",
+    "nombre": "MATHEUS CUNHA",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA18",
+    "nombre": "GABRIEL MARTINELLI",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA19",
+    "nombre": "RAPHINHA",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "BRA20",
+    "nombre": "ESTEVAO",
+    "seccion": "BRASIL"
+  },
+  {
+    "id": "MAR01",
+    "nombre": "SELECCION DE FUTBOL DE MARRUECOS",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR02",
+    "nombre": "YASSINE BOUNOU",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR03",
+    "nombre": "MUNIR EL KAJOUR",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR04",
+    "nombre": "ACHRAF HAKIMI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR05",
+    "nombre": "NOUSSAIR MAZRAOUI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR06",
+    "nombre": "NAYEF AGUERD",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR07",
+    "nombre": "ROMAIN SAISS",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR08",
+    "nombre": "JAWAD EL YAMIQ",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR09",
+    "nombre": "ADAM MASINA",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR10",
+    "nombre": "SOFYAN AMRABAT",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR11",
+    "nombre": "AZZEDINE OUNAHI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR12",
+    "nombre": "ELIESSE BEN SEGHIR",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR13",
+    "nombre": "SELECCION DE FUTBOL DE MARRUECOS",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR14",
+    "nombre": "BILAL EL KHANNOUSS",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR15",
+    "nombre": "ISMAEL SAIBARI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR16",
+    "nombre": "YOUSSEF EN-NESYRI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR17",
+    "nombre": "ABDE EZZALZOULI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR18",
+    "nombre": "SOUFIANE RAHIMI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR19",
+    "nombre": "BRAHIM DIAZ",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "MAR20",
+    "nombre": "AYOUB EL KAABI",
+    "seccion": "MARRUECOS"
+  },
+  {
+    "id": "HAI 01",
+    "nombre": "SELECCION NACIONAL DE HAITI",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 02",
+    "nombre": "JOHNY PLACIDE",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 03",
+    "nombre": "CARLENS ARCUS",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 04",
+    "nombre": "MARTIN EXPERIENCE",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 05",
+    "nombre": "JEAN KEVIN DUVERNE",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 06",
+    "nombre": "RICARDO ADÉ",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 07",
+    "nombre": "DUKE LACROIX",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 08",
+    "nombre": "GARVEN METUSALA",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 09",
+    "nombre": "HANNES DEL CROIX",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 10",
+    "nombre": "LEVERTON PIERRE",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 11",
+    "nombre": "DANLEY JEAN JACQUES",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 12",
+    "nombre": "JEAN RICNER BELLEGARDE",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 13",
+    "nombre": "SELECCION NACIONAL DE HAITI",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 14",
+    "nombre": "CHRISTOPHER ATTYS",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 15",
+    "nombre": "DERRICK ETIENNER JR.",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 16",
+    "nombre": "JOSUÉ CASIMIR",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 17",
+    "nombre": "RUBEN PROVIDENCE",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 18",
+    "nombre": "DUCKENS NAZON",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 19",
+    "nombre": "LOUICIUS DEEDSON",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "HAI 20",
+    "nombre": "FRANTZDY PIERROT",
+    "seccion": "HAITI"
+  },
+  {
+    "id": "SCO01",
+    "nombre": "SELECCION NACIONAL DE ESCOCIA",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO02",
+    "nombre": "ANGUS GUNN",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO03",
+    "nombre": "JACK HENDRY",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO04",
+    "nombre": "KIERAN TIERNEY",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO05",
+    "nombre": "AARON HICKEY",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO06",
+    "nombre": "ANDREW ROBERTSON",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO07",
+    "nombre": "SCOTT MCKENNA",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO08",
+    "nombre": "JOHN SOUTTAR",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO09",
+    "nombre": "ANTHONY RALSTON",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO10",
+    "nombre": "GRANT HANLEY",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO11",
+    "nombre": "SCOTT MCTOMMINAY",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO12",
+    "nombre": "BILLY GILMOUR",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO13",
+    "nombre": "SELECCION NACIONAL DE ESCOCIA",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO14",
+    "nombre": "LEWIS FERGUSON",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO15",
+    "nombre": "RYAN CHRISTIE",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO16",
+    "nombre": "KENNY MCLEAN",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO17",
+    "nombre": "JOHN MCGINN",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO18",
+    "nombre": "LYNDON DYKES",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO19",
+    "nombre": "CHE ADAMS",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "SCO20",
+    "nombre": "BEN GANNON-DOAK",
+    "seccion": "ESCOCIA"
+  },
+  {
+    "id": "USA01",
+    "nombre": "SELECCION DE FUTBOL DE ESTADOS UNIDOS",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA02",
+    "nombre": "MATT FREESE",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA03",
+    "nombre": "CHRIS RICHARDS",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA04",
+    "nombre": "TIM REAM",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA05",
+    "nombre": "MARK MCKENZIE",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA06",
+    "nombre": "ALEX FREEMAN",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA07",
+    "nombre": "ANTONEE ROBINSON",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA08",
+    "nombre": "TYLER ADAMS",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA09",
+    "nombre": "TANNER TESSMANN",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA10",
+    "nombre": "WESTON MCKENNIE",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA11",
+    "nombre": "CRISTIAN ROLDAN",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA12",
+    "nombre": "TIMOTHY WEAH",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA13",
+    "nombre": "SELECCION DE FUTBOL DE ESTADOS UNIDOS",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA14",
+    "nombre": "DIEGO LUNA",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA15",
+    "nombre": "MALIK TILLMAN",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA16",
+    "nombre": "CHRISTIAN PULISIC",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA17",
+    "nombre": "BRENDEN AARONSON",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA18",
+    "nombre": "RICARDO PEPI",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA19",
+    "nombre": "HAJI WRIGHT",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "USA20",
+    "nombre": "FOLARIN BALOGUN",
+    "seccion": "ESTADOS UNIDOS"
+  },
+  {
+    "id": "PAR01",
+    "nombre": "SELECCION DE FUTBOL DE PARAGUAY",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR02",
+    "nombre": "ROBERTO FERNANDEZ",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR03",
+    "nombre": "ORLANDO GILL",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR04",
+    "nombre": "GUSTAVO GOMEZ",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR05",
+    "nombre": "FABIAN BALBUENA",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR06",
+    "nombre": "JUAN JOSE CACERES",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR07",
+    "nombre": "OMAR ALDRETE",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR08",
+    "nombre": "JUNIOR ALONSO",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR09",
+    "nombre": "MATHIAS VILLASANTI",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR10",
+    "nombre": "DIEGO GOMEZ",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR11",
+    "nombre": "DAMIAN BOBADILLA",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR12",
+    "nombre": "ANDRÉS CUBAS",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR13",
+    "nombre": "SELECCION DE FUTBOL DE PARAGUAY",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR14",
+    "nombre": "MATIAS GALARZA FONDA",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR15",
+    "nombre": "JULIO ENCISO",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR16",
+    "nombre": "ALEJANDRO ROMERO GAMARRA",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR17",
+    "nombre": "MIGUEL ALMIRON",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR18",
+    "nombre": "RAMON SOSA",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR19",
+    "nombre": "ANGEL ROMERO",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "PAR20",
+    "nombre": "ANTONIO SANABRIA",
+    "seccion": "PARAGUAY"
+  },
+  {
+    "id": "AUS01",
+    "nombre": "SELECCION NACIONAL DE AUSTRALIA",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS02",
+    "nombre": "MATTHEW RYAN",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS03",
+    "nombre": "JOE GAUCI",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS04",
+    "nombre": "HARRY SOUTTAR",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS05",
+    "nombre": "ALESSANDRO CIRCATI",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS06",
+    "nombre": "JORDAN BOS",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS07",
+    "nombre": "AZIZ BEHICH",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS08",
+    "nombre": "CAMERON BURGESS",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS09",
+    "nombre": "LEWIS MILLER",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS10",
+    "nombre": "MILOS DEGENEK",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS11",
+    "nombre": "JACKSON IRVINE",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS12",
+    "nombre": "RILEY MCGREE",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS13",
+    "nombre": "SELECCION NACIONAL DE AUSTRALIA",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS14",
+    "nombre": "AIDEN O´NEILL",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS15",
+    "nombre": "CONNOR METCALFE",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS16",
+    "nombre": "PATRICK YAZBECK",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS17",
+    "nombre": "CRAIG GOODWIN",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS18",
+    "nombre": "KUSINI VENGI",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS19",
+    "nombre": "NESTORY IRANKUNDA",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "AUS20",
+    "nombre": "MOHAMED TOURE",
+    "seccion": "AUSTRALIA"
+  },
+  {
+    "id": "TUR01",
+    "nombre": "SELECCION NACIONAL DE TURQUIA",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR02",
+    "nombre": "UGURCAN CAKIR",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR03",
+    "nombre": "MERT MULDUR",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR04",
+    "nombre": "ZEKI CELIK",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR05",
+    "nombre": "ABDULKERIM BARDAKCI",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR06",
+    "nombre": "CAGLAR SOYUNCU",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR07",
+    "nombre": "MERIH DEMIRAL",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR08",
+    "nombre": "FERDI KADIOGLU",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR09",
+    "nombre": "KAAN AYHAN",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR10",
+    "nombre": "ISMAIL YUKSEK",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR11",
+    "nombre": "HAKAN CALHANOGLU",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR12",
+    "nombre": "ORKUN KOKCU",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR13",
+    "nombre": "SELECCION NACIONAL DE TURQUIA",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR14",
+    "nombre": "ARDA GULER",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR15",
+    "nombre": "IRFAN CAN KAHVECI",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR16",
+    "nombre": "YUNUS AKGUN",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR17",
+    "nombre": "CAN UZUN",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR18",
+    "nombre": "BARIS ALPER YILMAZ",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR19",
+    "nombre": "KEREM AKTURKOGLU",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "TUR20",
+    "nombre": "KENAN YILDIZ",
+    "seccion": "TURQUIA"
+  },
+  {
+    "id": "GER01",
+    "nombre": "SELECCION DE FUTBOL DE ALEMANIA",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER02",
+    "nombre": "MARC-ANDRE TER STEGEN",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER03",
+    "nombre": "JONATHAN TAH",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER04",
+    "nombre": "DAIVD RAUM",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER05",
+    "nombre": "NICO SCHLOTTERBECK",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER06",
+    "nombre": "ANTONIO RUDIGER",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER07",
+    "nombre": "WALDEMAR ANTON",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER08",
+    "nombre": "RIDLE BAKU",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER09",
+    "nombre": "MAXIMILIAN MITTELSTADT",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER10",
+    "nombre": "JOSHUA KIMMICH",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER11",
+    "nombre": "FLORIAN WIRTZ",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER12",
+    "nombre": "FELIZ NMECHA",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER13",
+    "nombre": "SELECCION DE FUTBOL DE ALEMANIA",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER14",
+    "nombre": "LEON GORETZKA",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER15",
+    "nombre": "JAMAL MUSIALA",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER16",
+    "nombre": "SERGE GNABRY",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER17",
+    "nombre": "KAI HAVERTZ",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER18",
+    "nombre": "LEROY SANE",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER19",
+    "nombre": "KARIM ADEYEMI",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "GER20",
+    "nombre": "NICK WOLTEMADE",
+    "seccion": "ALEMANIA"
+  },
+  {
+    "id": "CUW01",
+    "nombre": "SELECCION DE FUTBOL DE CURAZAO",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW02",
+    "nombre": "ELOY ROOM",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW03",
+    "nombre": "ARMANDO OBISPO",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW04",
+    "nombre": "SHEREL FLORANUS",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW05",
+    "nombre": "JURIEN GAARI",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW06",
+    "nombre": "JOSHUA BRENET",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW07",
+    "nombre": "ROSHON VAN EIJMA",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW08",
+    "nombre": "SHURANDY SAMBO",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW09",
+    "nombre": "LIVANO COMENENCIA",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW10",
+    "nombre": "GODFRIED ROEMERATOE",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW11",
+    "nombre": "JUNINHO BACUNA",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW12",
+    "nombre": "LEANDRO BACUNA",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW13",
+    "nombre": "SELECCION DE FUTBOL DE CURAZAO",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW14",
+    "nombre": "TAHITH CHONG",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW15",
+    "nombre": "KENJI GORRE",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW16",
+    "nombre": "JEARL MARGARITHA",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW17",
+    "nombre": "JURGEN LOCADIA",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW18",
+    "nombre": "JEREMY ANTONISSE",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW19",
+    "nombre": "GERVANE KASTANEER",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CUW20",
+    "nombre": "SONTJE HANSEN",
+    "seccion": "CURAZAO"
+  },
+  {
+    "id": "CIV01",
+    "nombre": "SELECCION NACIONAL DE COSTA DE MARFIL",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV02",
+    "nombre": "YAHIA FOFANA",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV03",
+    "nombre": "GHISLAIN KONAN",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV04",
+    "nombre": "WILFRIED SINGO",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV05",
+    "nombre": "ODILON KOSSOUNOU",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV06",
+    "nombre": "EVAN NDICKA",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV07",
+    "nombre": "WILLY BOLY",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV08",
+    "nombre": "EMMANUEL AGBADOU",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV09",
+    "nombre": "OUSMANE DOIMANDE",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV10",
+    "nombre": "FRACNK KESSIE",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV11",
+    "nombre": "SEKO FOFANA",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV12",
+    "nombre": "IBAHIM SANGARE",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV13",
+    "nombre": "SELECCION NACIONAL DE COSTA DE MARFIL",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV14",
+    "nombre": "JEAN PHILIPPE GBAMIN",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV15",
+    "nombre": "AMAD DIALLO",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV16",
+    "nombre": "SEBASTIEN HALLER",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV17",
+    "nombre": "SIMON ADINGRA",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV18",
+    "nombre": "YAN DIOMANDE",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV19",
+    "nombre": "EVANN GUESSAND",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "CIV20",
+    "nombre": "OUMAR DIAKITE",
+    "seccion": "COSTA DE MARFIL"
+  },
+  {
+    "id": "ECU01",
+    "nombre": "SELECCION NACIONAL DE ECUADOR",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU02",
+    "nombre": "HERNAN GALINDEZ",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU03",
+    "nombre": "GONZALO VALLE",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU04",
+    "nombre": "PIERO HINCAPIE",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU05",
+    "nombre": "PERVIS ESTUPIÑAN",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU06",
+    "nombre": "WILLIAN PACHO",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU07",
+    "nombre": "ANGELO PRECIADO",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU08",
+    "nombre": "JOEL ORDOÑEZ",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU09",
+    "nombre": "MOISES CAICEDO",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU10",
+    "nombre": "ALAN FRANCO",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU11",
+    "nombre": "KENDRY PAEZ",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU12",
+    "nombre": "PEDRO VITE",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU13",
+    "nombre": "SELECCION NACIONAL DE ECUADOR",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU14",
+    "nombre": "JOHN YEBOAH",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU15",
+    "nombre": "LEONARDO CAMPANA",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU16",
+    "nombre": "GONZALO PLATA",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU17",
+    "nombre": "NILSON ANGULO",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU18",
+    "nombre": "ALAN MINDA",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU19",
+    "nombre": "KEVIN RODRIGUEZ",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "ECU20",
+    "nombre": "ENNER VALENCIA",
+    "seccion": "ECUADOR"
+  },
+  {
+    "id": "NED01",
+    "nombre": "SELECCION DE FUTBOL DE HOLANDA",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED02",
+    "nombre": "BART VERBRUGGEN",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED03",
+    "nombre": "VIRGIL VAN DIJK",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED04",
+    "nombre": "MICKY VAN DE VEN",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED05",
+    "nombre": "JURRIEN TIMBER",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED06",
+    "nombre": "DENZEL DUMFRIES",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED07",
+    "nombre": "NATHAN AKE",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED08",
+    "nombre": "JAREMIE FRIMPONG",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED09",
+    "nombre": "JAN PAUL VAN HECKE",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED10",
+    "nombre": "TIJJANI REIJNDERS",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED11",
+    "nombre": "RYAN GRAVENBERCH",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED12",
+    "nombre": "TEUN KOOPMEINERS",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED13",
+    "nombre": "SELECCION DE FUTBOL DE HOLANDA",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED14",
+    "nombre": "FRENKIE DE JONG",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED15",
+    "nombre": "XAVI SIMMONS",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED16",
+    "nombre": "JUSTIN KLUIVERT",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED17",
+    "nombre": "MEMPHIS DEPAY",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED18",
+    "nombre": "DONYELL MALEN",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED19",
+    "nombre": "WOUT WEGHORST",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "NED20",
+    "nombre": "CODY GAKPO",
+    "seccion": "HOLANDA"
+  },
+  {
+    "id": "JAP01",
+    "nombre": "SELECCION DE FUTBOL DE JAPON",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP02",
+    "nombre": "ZION SUZUKI",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP03",
+    "nombre": "HENRY HEROKI MOCHIZUKI",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP04",
+    "nombre": "AYUMU SEKO",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP05",
+    "nombre": "JUNNOSUKE SUZUKI",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP06",
+    "nombre": "SHOGO TANIGUCHI",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP07",
+    "nombre": "TSUYOSHI WATANABE",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP08",
+    "nombre": "KAISHU SANO",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP09",
+    "nombre": "YUKI SOMA",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP10",
+    "nombre": "AO TANAKA",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP11",
+    "nombre": "DAICHI KAMADA",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP12",
+    "nombre": "TAKEFUSA KUBO",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP13",
+    "nombre": "SELECCION DE FUTBOL DE JAPON",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP14",
+    "nombre": "RITSU DOAN",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP15",
+    "nombre": "KEITO NAKAMURA",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP16",
+    "nombre": "TAKUMI MINAMINO",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP17",
+    "nombre": "SHUTO MACHINO",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP18",
+    "nombre": "JUNYA ITO",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP19",
+    "nombre": "KOKI OGAWA",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "JAP20",
+    "nombre": "AYASE UEDA",
+    "seccion": "JAPON"
+  },
+  {
+    "id": "SWE01",
+    "nombre": "SELECCION NACIONAL DE SUECIA",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE02",
+    "nombre": "VIKTOR JOHANSSON",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE03",
+    "nombre": "ISAK HEIN",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE04",
+    "nombre": "GABRIEL GUDMUNDSSON",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE05",
+    "nombre": "EMIL HOLM",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE06",
+    "nombre": "VICTOR NILSSON LINDELOF",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE07",
+    "nombre": "GUSTAF LAGERBIELKE",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE08",
+    "nombre": "LUCAS BERGVALL",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE09",
+    "nombre": "HUGO LARSSON",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE10",
+    "nombre": "JESPER KARLSTROM",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE11",
+    "nombre": "YASIN AYARI",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE12",
+    "nombre": "MATTIAS SVANBERG",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE13",
+    "nombre": "SELECCION NACIONAL DE SUECIA",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE14",
+    "nombre": "DANIEL SVENSSON",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE15",
+    "nombre": "KEN SEMA",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE16",
+    "nombre": "ROONY BARDGHJI",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE17",
+    "nombre": "DEJAN KULUSEVSKI",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE18",
+    "nombre": "ANTHONY ELANGA",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE19",
+    "nombre": "ALEXANDER ISAK",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "SWE20",
+    "nombre": "VIKTOR GYOKERES",
+    "seccion": "SUECIA"
+  },
+  {
+    "id": "TUN01",
+    "nombre": "SELECCION NACIONAL DE TUNEZ",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN02",
+    "nombre": "BECHIR BEN SAID",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN03",
+    "nombre": "AYMEHN DAHMEN",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN04",
+    "nombre": "VAN VALERY",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN05",
+    "nombre": "MONTASSAR TALBI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN06",
+    "nombre": "YASSINE MERIAH",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN07",
+    "nombre": "ALI ABDI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN08",
+    "nombre": "DYLAN BRONN",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN09",
+    "nombre": "ELLYES SKHIRI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN10",
+    "nombre": "AISSA LAIDOUNI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN11",
+    "nombre": "FERJANI SASSI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN12",
+    "nombre": "MIOHAMED ALI BEN ROMDHANE",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN13",
+    "nombre": "SELECCION NACIONAL DE TUNEZ",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN14",
+    "nombre": "HANNIBAL MEJBRI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN15",
+    "nombre": "ELIAS ACHOURI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN16",
+    "nombre": "ELIAS SAAD",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN17",
+    "nombre": "HAZEM MASTOURI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN18",
+    "nombre": "ISMAEL GHARBI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN19",
+    "nombre": "SAYFALLAH LTAIEF",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "TUN20",
+    "nombre": "NAIM SLITTI",
+    "seccion": "TUNEZ"
+  },
+  {
+    "id": "CC1",
+    "nombre": "LAMINE YAMAL",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC2",
+    "nombre": "JOSHUE KIMMICH",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC3",
+    "nombre": "HARRY KANE",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC4",
+    "nombre": "SANTIAGO GIMENEZ",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC5",
+    "nombre": "JOSKO GVARDIOL",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC6",
+    "nombre": "FEDERICO VALVERDE",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC7",
+    "nombre": "JEFFERSON LERMA",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC8",
+    "nombre": "ENNER VALENCIA",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC9",
+    "nombre": "GABRIEL MAGALHAES",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC10",
+    "nombre": "VIRGIL VAN DIJK",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC11",
+    "nombre": "ALPHONSO DAVIES",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC12",
+    "nombre": "EMILIANO MARTINEZ",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC13",
+    "nombre": "RAUL JIMENEZ",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "CC14",
+    "nombre": "LAUTARO MARTINEZ",
+    "seccion": "SECCIÓN 3"
+  },
+  {
+    "id": "BEL01",
+    "nombre": "SELECCION DE FUTBOL DE BELGICA",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL02",
+    "nombre": "THIBAUT COURTOIS",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL03",
+    "nombre": "ARTHUR THEATE",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL04",
+    "nombre": "TIMOTHY CASTAGNE",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL05",
+    "nombre": "ZENO DEBASR",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL06",
+    "nombre": "BRANDON MECHELE",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL07",
+    "nombre": "MAXIM DE CUYPER",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL08",
+    "nombre": "THOMAS MEUNIER",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL09",
+    "nombre": "YOURI TIELEMANS",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL10",
+    "nombre": "AMADOU ONANA",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL11",
+    "nombre": "NICOLAS RASKIN",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL12",
+    "nombre": "ALEXIS SAELEMAEKERS",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL13",
+    "nombre": "SELECCION DE FUTBOL DE BELGICA",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL14",
+    "nombre": "HANS VANAKEN",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL15",
+    "nombre": "KEVIN DEBRUYNE",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL16",
+    "nombre": "JEREMY DOKU",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL17",
+    "nombre": "CHARLES DE KETELAERE",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL18",
+    "nombre": "LEANDRO TROSSARD",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL19",
+    "nombre": "LIOS OPENDA",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "BEL20",
+    "nombre": "ROMELU LUKAKU",
+    "seccion": "BELGICA"
+  },
+  {
+    "id": "EGY01",
+    "nombre": "SELECCION DE FUTBOL DE EGIPTO",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY02",
+    "nombre": "MOHAMED ELSHENAWY",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY03",
+    "nombre": "MOHAMED HANY",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY04",
+    "nombre": "MOHAMED HAMBY",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY05",
+    "nombre": "YASSER IBRAHIM",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY06",
+    "nombre": "KHALED SOBHI",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY07",
+    "nombre": "RAMY RABIA",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY08",
+    "nombre": "HOSSAM ABDELMAGUID",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY09",
+    "nombre": "AHMED FATOUH",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY10",
+    "nombre": "MARWAN ATTIA",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY11",
+    "nombre": "ZIZO",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY12",
+    "nombre": "HAMDY FATHY",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY13",
+    "nombre": "SELECCION DE FUTBOL DE EGIPTO",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY14",
+    "nombre": "MOHANAD LASHEEN",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY15",
+    "nombre": "EMAM ASHOUR",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY16",
+    "nombre": "OSAMA FAISAL",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY17",
+    "nombre": "MOHAMED SALAH",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY18",
+    "nombre": "MOSTAFA MOHAMED",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY19",
+    "nombre": "TREZEGUET",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "EGY20",
+    "nombre": "OMAR MARMOUSH",
+    "seccion": "EGIPTO"
+  },
+  {
+    "id": "IRN01",
+    "nombre": "SELECCION NACIONAL DE IRAN",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN02",
+    "nombre": "ALIREZA BEIRANVAND",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN03",
+    "nombre": "MORTEZA POURALIGANJI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN04",
+    "nombre": "EHSAN HAJSAFI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN05",
+    "nombre": "MILAD MOHAMMADI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN06",
+    "nombre": "SHOJAE KHALILZAEDH",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN07",
+    "nombre": "RAMIN REZAEIAN",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN08",
+    "nombre": "HOSSEIN KANAANI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN09",
+    "nombre": "SADEGH MOHARRAMI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN10",
+    "nombre": "SALEH HARDANI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN11",
+    "nombre": "SAEED EZTOLAHI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN12",
+    "nombre": "SAMAN GHODDOS",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN13",
+    "nombre": "SELECCION NACIONAL DE IRAN",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN14",
+    "nombre": "OMID NOORAFKAN",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN15",
+    "nombre": "ROOZBEH CHESHMI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN16",
+    "nombre": "MOHAMMAD MOHEBI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN17",
+    "nombre": "SARDAR AZMOUN",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN18",
+    "nombre": "MEHDI TAREMI",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN19",
+    "nombre": "ALIREZA JAHANBAKHSH",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "IRN20",
+    "nombre": "ALI GHOLIZADEH",
+    "seccion": "IRAN"
+  },
+  {
+    "id": "NZL01",
+    "nombre": "SELECCION NACIONAL DE NUEVA ZELANDA",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL02",
+    "nombre": "MAX CROCOMBE",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL03",
+    "nombre": "ALEX PAULSEN",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL04",
+    "nombre": "MICHAEL BOXALL",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL05",
+    "nombre": "LIBERATO CACACE",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL06",
+    "nombre": "TIM PAYNE",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL07",
+    "nombre": "TYLER BINDON",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL08",
+    "nombre": "FRANCIS DE VRIES",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL09",
+    "nombre": "FINN SURMAN",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL10",
+    "nombre": "JOE BELL",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL11",
+    "nombre": "SARPREET SINGH",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL12",
+    "nombre": "RYAN THOMAS",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL13",
+    "nombre": "SELECCION NACIONAL DE NUEVA ZELANDA",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL14",
+    "nombre": "MATTHEW GARBETT",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL15",
+    "nombre": "MARKO STAMENIC",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL16",
+    "nombre": "BEN OLD",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL17",
+    "nombre": "CHRIS WOOD",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL18",
+    "nombre": "ELIJAH JUST",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL19",
+    "nombre": "CALLUM MCCOWATT",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "NZL20",
+    "nombre": "KOSTA BARBAROUSES",
+    "seccion": "NUEVA ZELANDA"
+  },
+  {
+    "id": "ESP01",
+    "nombre": "SELECCION DE FUTBOL DE ESPAÑA",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP02",
+    "nombre": "UNAI SIMON",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP03",
+    "nombre": "ROBIN LE NORMAND",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP04",
+    "nombre": "AYMERIC LAPORTE",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP05",
+    "nombre": "DEAN HUIJSEN",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP06",
+    "nombre": "PEDRO PORRO",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP07",
+    "nombre": "DANI CARVAJAL",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP08",
+    "nombre": "MARC CUCURELLA",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP09",
+    "nombre": "MARTIN ZUBIMENDI",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP10",
+    "nombre": "RODRI",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP11",
+    "nombre": "PEDRI",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP12",
+    "nombre": "FABIAN RUIZ",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP13",
+    "nombre": "SELECCION DE FUTBOL DE ESPAÑA",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP14",
+    "nombre": "MIKEL MERINO",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP15",
+    "nombre": "LAMINE YAMAL",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP16",
+    "nombre": "DANI OLMO",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP17",
+    "nombre": "NICO WILLIAMS",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP18",
+    "nombre": "FERRAN TORRES",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP19",
+    "nombre": "ALVARO MORATA",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "ESP20",
+    "nombre": "MIKEL OYARZABAL",
+    "seccion": "ESPAÑA"
+  },
+  {
+    "id": "CPV01",
+    "nombre": "SELECCION DE FUTBOL DE CABO VERDE",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV02",
+    "nombre": "VOZINHA",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV03",
+    "nombre": "LOGAN COSTA",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV04",
+    "nombre": "PICO",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV05",
+    "nombre": "DINEY",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV06",
+    "nombre": "STEVEN MOREIRA",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV07",
+    "nombre": "WAGNER PINA",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV08",
+    "nombre": "JOAO PAULO",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV09",
+    "nombre": "YANNICK SEMEDO",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV10",
+    "nombre": "KEVIN PINA",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV11",
+    "nombre": "PATRICK ANDRADE",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV12",
+    "nombre": "JAMIRO MONTEIRO",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV13",
+    "nombre": "SELECCION DE FUTBOL DE CABO VERDE",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV14",
+    "nombre": "DEROY DUARTE",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV15",
+    "nombre": "GARRY RODRÍGUES",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV16",
+    "nombre": "JOVANE CABRAL",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV17",
+    "nombre": "RYAN MENDES",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV18",
+    "nombre": "DAILON LIVRAMENTO",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV19",
+    "nombre": "WILLY SEMEDO",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "CPV20",
+    "nombre": "BEBE",
+    "seccion": "CABO VERDE"
+  },
+  {
+    "id": "KSA01",
+    "nombre": "SELECCION NACIONAL DE ARABIA SAUDITA",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA02",
+    "nombre": "NAWAF ALAQIDI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA03",
+    "nombre": "ABDULRAHMAN ALSANBI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA04",
+    "nombre": "SAUD ABDULHAMID",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA05",
+    "nombre": "NAWAF BUWASHL",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA06",
+    "nombre": "JEHAD THIKRI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA07",
+    "nombre": "MOTEB ALHARBI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA08",
+    "nombre": "HASSAN ALTAMBAKTI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA09",
+    "nombre": "MUSAB ALJUWAYR",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA10",
+    "nombre": "ZIYAD ALJOHANI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA11",
+    "nombre": "ABDULLAH ALKHAIBARI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA12",
+    "nombre": "NASSER ALDAWSARI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA13",
+    "nombre": "SELECCION NACIONAL DE ARABIA SAUDITA",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA14",
+    "nombre": "SALEH ABU ALSHAMAT",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA15",
+    "nombre": "MARWAN ALSAHAFI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA16",
+    "nombre": "SALEM ALDAWSARI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA17",
+    "nombre": "ABDULRAHMAN ALOBUD",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA18",
+    "nombre": "FERAS ALBRIKAN",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA19",
+    "nombre": "SALEH ALSHEHRI",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "KSA20",
+    "nombre": "ABDULLAH ALHAMDAN",
+    "seccion": "ARABIA SAUDITA"
+  },
+  {
+    "id": "URU01",
+    "nombre": "SELECCION NACIONAL DE URUGUAY",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU02",
+    "nombre": "SERGIO ROCHET",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU03",
+    "nombre": "SANTIAGO MELE",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU04",
+    "nombre": "RONALD ARAUJO",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU05",
+    "nombre": "JOSE MARIA GIMENEZ",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU06",
+    "nombre": "SEBASTIAN CACERES",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU07",
+    "nombre": "MATHIAS OLIVERA",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU08",
+    "nombre": "GUILLERMO VARELA",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU09",
+    "nombre": "NAHITAN NANDEZ",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU10",
+    "nombre": "FEDERICO VALVERDE",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU11",
+    "nombre": "GIORGIAN DE ARRASCAETA",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU12",
+    "nombre": "RODRIGO BETANCOUR",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU13",
+    "nombre": "SELECCION NACIONAL DE URUGUAY",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU14",
+    "nombre": "MANUEL UGARTE",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU15",
+    "nombre": "NICOLAS DE LA CRUZ",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU16",
+    "nombre": "MAXI ARAUJO",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU17",
+    "nombre": "DARWIN NUÑEZ",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU18",
+    "nombre": "FEDERICO VIÑAS",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU19",
+    "nombre": "RODRIGO AGUIRRE",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "URU20",
+    "nombre": "FACUNDO PELLISTRI",
+    "seccion": "URUGUAY"
+  },
+  {
+    "id": "FRA01",
+    "nombre": "SELECCION DE FUTBOL DE FRANCIA",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA02",
+    "nombre": "MIKE MAIGNAN",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA03",
+    "nombre": "THEO HERNANDEZ",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA04",
+    "nombre": "WILLIAM SALIBA",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA05",
+    "nombre": "JULES KOUNDE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA06",
+    "nombre": "IBRAHIMA KONATE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA07",
+    "nombre": "DAYOT UPAMECANO",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA08",
+    "nombre": "LUCAS DIGNE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA09",
+    "nombre": "AURELIEN TCHOUAMENI",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA10",
+    "nombre": "EDUARDO CAMAVINGA",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA11",
+    "nombre": "MANU KONE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA12",
+    "nombre": "ADRIEN RABIOT",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA13",
+    "nombre": "SELECCION DE FUTBOL DE FRANCIA",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA14",
+    "nombre": "MICHAEL OLISE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA15",
+    "nombre": "OUSMANE DEMBELE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA16",
+    "nombre": "BRADLEY BARCOLA",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA17",
+    "nombre": "DESIRE DOUE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA18",
+    "nombre": "KINGSLEY COMAN",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA19",
+    "nombre": "HUGO EKITIKE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "FRA20",
+    "nombre": "KYLIAN MBAPPE",
+    "seccion": "FRANCIA"
+  },
+  {
+    "id": "SEN01",
+    "nombre": "SELECCION DE FUTBOL DE SENEGAL",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN02",
+    "nombre": "EDOUARD MENDY",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN03",
+    "nombre": "YEHVANN DIOUF",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN04",
+    "nombre": "MOUSSA NIAKHATE",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN05",
+    "nombre": "ABDOULAYE SECK",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN06",
+    "nombre": "ISMAIL JAKOBS",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN07",
+    "nombre": "EL HADJI MALICK DIOUF",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN08",
+    "nombre": "KALIDOU KOULIBALY",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN09",
+    "nombre": "IDRISSA GANA GUEYE",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN10",
+    "nombre": "PAPE MATAR SARR",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN11",
+    "nombre": "PAPE GUEYE",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN12",
+    "nombre": "HABIB DIARRA",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN13",
+    "nombre": "SELECCION DE FUTBOL DE SENEGAL",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN14",
+    "nombre": "LAMINE CAMARA",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN15",
+    "nombre": "SADIO MANE",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN16",
+    "nombre": "ISMAILA SARR",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN17",
+    "nombre": "BOULAYE DIA",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN18",
+    "nombre": "ILIMAN NDIAYE",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN19",
+    "nombre": "NICOLAS JACKSON",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "SEN20",
+    "nombre": "KREPIN DIATTA",
+    "seccion": "SENEGAL"
+  },
+  {
+    "id": "IRQ01",
+    "nombre": "SELECCION NACIONAL DE IRAQ",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ02",
+    "nombre": "JALAL HASSAN",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ03",
+    "nombre": "REBIN SULAKA",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ04",
+    "nombre": "HUSSEIN ALI",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ05",
+    "nombre": "AKAM HASHEM",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ06",
+    "nombre": "MERCHAS DOSKI",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ07",
+    "nombre": "ZAID TAHSEEN",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ08",
+    "nombre": "MANAF YOUNIS",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ09",
+    "nombre": "ZIDANE IQBAL",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ10",
+    "nombre": "AMIR AL-AMMARI",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ11",
+    "nombre": "IBRAHIM BAYESH",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ12",
+    "nombre": "ALI JASIM",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ13",
+    "nombre": "SELECCION NACIONAL DE IRAQ",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ14",
+    "nombre": "YOUSSEF AMYN",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ15",
+    "nombre": "AIMAR SHER",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ16",
+    "nombre": "MARKO FARJI",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ17",
+    "nombre": "OSAMA RASHID",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ18",
+    "nombre": "ALI AL-HAMADI",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ19",
+    "nombre": "AYMEN HUSSEIN",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "IRQ20",
+    "nombre": "MOHANAD ALI",
+    "seccion": "IRAQ"
+  },
+  {
+    "id": "NOR01",
+    "nombre": "SELECCION NACIONAL DE NORUEGA",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR02",
+    "nombre": "ORJAN NYLAND",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR03",
+    "nombre": "JULIAN RYERSON",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR04",
+    "nombre": "LEO OSTIGARD",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR05",
+    "nombre": "KRISTOFFER VASSBAKK AJER",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR06",
+    "nombre": "MARCUS HOLMGREN PEDERSEN",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR07",
+    "nombre": "DAVID MOLLER WOLFE",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR08",
+    "nombre": "TORBJORN HEGGEM",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR09",
+    "nombre": "MORTEN THORSBY",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR10",
+    "nombre": "MARTIN ODEGAARD",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR11",
+    "nombre": "SANDER BERGE",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR12",
+    "nombre": "ANDREAS SCHJELDERUP",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR13",
+    "nombre": "SELECCION NACIONAL DE NORUEGA",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR14",
+    "nombre": "PATRICK BERG",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR15",
+    "nombre": "ERLING HAALAND",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR16",
+    "nombre": "ALEXANDER SORLOTH",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR17",
+    "nombre": "ARON DONNUM",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR18",
+    "nombre": "JORGEN STRAND LARSEN",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR19",
+    "nombre": "ANTONIO NUSA",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "NOR20",
+    "nombre": "OSCAR BOBB",
+    "seccion": "NORUEGA"
+  },
+  {
+    "id": "ARG01",
+    "nombre": "SELECCION DE FUTBOL DE ARGENTINA",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG02",
+    "nombre": "EMILIANO MARTINEZ",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG03",
+    "nombre": "NAHUEL MOLINA",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG04",
+    "nombre": "CRISTIAN ROMERO",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG05",
+    "nombre": "NICOLAS OTAMENDI",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG06",
+    "nombre": "NICOLAS TAGLIAFICO",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG07",
+    "nombre": "LEONARDO BALERDI",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG08",
+    "nombre": "ENZO FERNANDEZ",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG09",
+    "nombre": "ALEXIS MAC ALLISTER",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG10",
+    "nombre": "RODRIGO DE PAUL",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG11",
+    "nombre": "EXEQUIEL PALACIOS",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG12",
+    "nombre": "LEANDRO PAREDES",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG13",
+    "nombre": "SELECCION DE FUTBOL DE ARGENTINA",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG14",
+    "nombre": "NICO PAZ",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG15",
+    "nombre": "FRANCO MASTANTUONO",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG16",
+    "nombre": "NICO GONZALEZ",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG17",
+    "nombre": "LIONEL MESSI",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG18",
+    "nombre": "LAUTARO MARTINEZ",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG19",
+    "nombre": "JULIAN ALVAREZ",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ARG20",
+    "nombre": "GIULIANO SIMEONE",
+    "seccion": "ARGENTINA"
+  },
+  {
+    "id": "ALG01",
+    "nombre": "SELECCION DE FUTBOL DE ALGERIA",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG02",
+    "nombre": "ALEXIS GUENDOUZ",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG03",
+    "nombre": "RAMY BENSEBAINI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG04",
+    "nombre": "YOUCEF ATAL",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG05",
+    "nombre": "RAYAN AIT NOURI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG06",
+    "nombre": "MOHAMED AMINE TOUGAI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG07",
+    "nombre": "AISSA MANDI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG08",
+    "nombre": "ISMAEL BENNACER",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG09",
+    "nombre": "HOUSSEM AOUAR",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG10",
+    "nombre": "HICHAM BOUDAOUI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG11",
+    "nombre": "RAMIZ ZERROUKI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG12",
+    "nombre": "NABIL BENTALEB",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG13",
+    "nombre": "SELECCION DE FUTBOL DE ALGERIA",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG14",
+    "nombre": "FARES CHAIBI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG15",
+    "nombre": "RIYAD MAHREZ",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG16",
+    "nombre": "SAID BENRAHMA",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG17",
+    "nombre": "ANIS HADJ MOUSSA",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG18",
+    "nombre": "AMINE GOUIRI",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG19",
+    "nombre": "BAGHDAD BOUNEDJAH",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "ALG20",
+    "nombre": "MOHAMMED AMOURA",
+    "seccion": "ALGERIA"
+  },
+  {
+    "id": "AUT01",
+    "nombre": "SELECCION NACIONAL DE AUSTRIA",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT02",
+    "nombre": "ALEXANDER SCHLAGER",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT03",
+    "nombre": "PATRICK PENTZ",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT04",
+    "nombre": "DAVID ALABA",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT05",
+    "nombre": "KEVIN DANSO",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT06",
+    "nombre": "PHILLIP LIENHART",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT07",
+    "nombre": "STEFAN POSCH",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT08",
+    "nombre": "PHILLIP MWENE",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT09",
+    "nombre": "ALEXANDER PRASS",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT10",
+    "nombre": "XAVER SCHLAER",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT11",
+    "nombre": "MARCEL SABITZER",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT12",
+    "nombre": "KONRAD LAIMER",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT13",
+    "nombre": "SELECCION NACIONAL DE AUSTRIA",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT14",
+    "nombre": "FLORIAN GRILLITSCH",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT15",
+    "nombre": "NICOLAS SEIWALD",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT16",
+    "nombre": "ROMANO SCHMID",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT17",
+    "nombre": "PATRICK WIMMER",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT18",
+    "nombre": "CHRISTOPH BAUMGARTNER",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT19",
+    "nombre": "MICHAEL GREGORITSCH",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "AUT20",
+    "nombre": "MARKO ARNAUTOVIC",
+    "seccion": "AUSTRIA"
+  },
+  {
+    "id": "JOR01",
+    "nombre": "SELECCION NACIONAL DE JORDANIA",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR02",
+    "nombre": "YAZEED ABULAILA",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR03",
+    "nombre": "IHSAN HADDAD",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR04",
+    "nombre": "MOHAMMAD ABU HASHISH",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR05",
+    "nombre": "YAZAN AL-ARAB",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR06",
+    "nombre": "ABDALLAH NASIB",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR07",
+    "nombre": "SALLEM OBAID",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR08",
+    "nombre": "MOHAMMAD ABUALNADI",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR09",
+    "nombre": "IBRAHIM SAADEH",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR10",
+    "nombre": "NIZAR AL-RASHDAN",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR11",
+    "nombre": "NOOR AL-RAWABDEH",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR12",
+    "nombre": "MOHAMMAD ABU TAHA",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR13",
+    "nombre": "SELECCION NACIONAL DE JORDANIA",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR14",
+    "nombre": "AMER JAMOUS",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR15",
+    "nombre": "MOUSA AL-TAAMARI",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR16",
+    "nombre": "YAZAN AL-NAIMAT",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR17",
+    "nombre": "MAHMOUD AL-MARDI",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR18",
+    "nombre": "ALI OLWAN",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR19",
+    "nombre": "MOHAMMAD ABU ZRAYQ",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "JOR20",
+    "nombre": "IBRAHIM SABRA",
+    "seccion": "JORDANIA"
+  },
+  {
+    "id": "POR 01",
+    "nombre": "SELECCION DE FUTBOL DE PORTUGAL",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 02",
+    "nombre": "DIOGO COSTA",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 03",
+    "nombre": "JOSE SA",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 04",
+    "nombre": "RUBEN DIAS",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 05",
+    "nombre": "JOAO CANCELO",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 06",
+    "nombre": "DIOGO DALOT",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 07",
+    "nombre": "NUNO MENDES",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 08",
+    "nombre": "GONCALO INACIO",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 09",
+    "nombre": "BERNARDO SILVA",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 10",
+    "nombre": "BRUNO FERNANDES",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 11",
+    "nombre": "RUBEN NEVES",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 12",
+    "nombre": "VITINHA",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 13",
+    "nombre": "SELECCION DE FUTBOL DE PORTUGAL",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 14",
+    "nombre": "RUBEN NEVES",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 15",
+    "nombre": "CRISTIANO RONALDO",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 16",
+    "nombre": "FRANCISCO TRINCAO",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 17",
+    "nombre": "JOAO FELIX",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 18",
+    "nombre": "GONCALO RAMOS",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 19",
+    "nombre": "PEDRO NETO",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "POR 20",
+    "nombre": "RAFAEL LEAO",
+    "seccion": "PORTUGAL"
+  },
+  {
+    "id": "COD01",
+    "nombre": "SELECCION DE FUTBOL DE RD CONGO",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD02",
+    "nombre": "LIONEL MPASI",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD03",
+    "nombre": "AARON WAN-BISSAKA",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD04",
+    "nombre": "AXEL TUANZEBE",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD05",
+    "nombre": "ARTHUR MASUAKU",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD06",
+    "nombre": "CHANCEL MBEMBA",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD07",
+    "nombre": "JORIS KAYEMBE",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD08",
+    "nombre": "CHARLES PICKEL",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD09",
+    "nombre": "NGAL'AYEL MUKAU",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD10",
+    "nombre": "EDO KAYEMBE",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD11",
+    "nombre": "SAMUEL MOUTOUSSAMY",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD12",
+    "nombre": "NOAH SADIKI",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD13",
+    "nombre": "SELECCION DE FUTBOL DE RD CONGO",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD14",
+    "nombre": "THEO BONGONDA",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD15",
+    "nombre": "MESCHACK ELIA",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD16",
+    "nombre": "YOANE WISSA",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD17",
+    "nombre": "BRIAN CIPENGA",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD18",
+    "nombre": "FISTON MAYELE",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD19",
+    "nombre": "CRDRIC BAKAMBU",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "COD20",
+    "nombre": "NATHANAEL MBUKU",
+    "seccion": "REPUBLICA DEMOCRATICA DEL CONGO"
+  },
+  {
+    "id": "UZB01",
+    "nombre": "SELECCION NACIONAL DE UZBEKISTAN",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB02",
+    "nombre": "UTKIR YUSUPOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB03",
+    "nombre": "FARRUKH SAYFIEV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB04",
+    "nombre": "SHERZOO NASRULLAEV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB05",
+    "nombre": "UMAR ESHMURODOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB06",
+    "nombre": "HUSNIDDIN ALIQULOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB07",
+    "nombre": "RUSTAM ASHURMATOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB08",
+    "nombre": "KHOJIAKBAR ALIJONOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB09",
+    "nombre": "ABDUKODIR KHUSANOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB10",
+    "nombre": "ODILJON HAMROBEKOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB11",
+    "nombre": "OTABEK SHUKUROV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB12",
+    "nombre": "JAMSHID ISKANDEROV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB13",
+    "nombre": "SELECCION NACIONAL DE UZBEKISTAN",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB14",
+    "nombre": "AZIZBEK TURGUNBOEV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB15",
+    "nombre": "KHOJIMAT ERKINOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB16",
+    "nombre": "ELDOR SHOMURODOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB17",
+    "nombre": "OSTON URUNOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB18",
+    "nombre": "JALOLIDDIN MASHARIPOV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB19",
+    "nombre": "IGOR SERGEEV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "UZB20",
+    "nombre": "ABBOSBEK FAYZULLAEV",
+    "seccion": "UZBEKISTAN"
+  },
+  {
+    "id": "COL01",
+    "nombre": "SELECCION NACIONAL DE COLOMBIA",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL02",
+    "nombre": "CAMILO VARGAS",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL03",
+    "nombre": "DAVID OSPINA",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL04",
+    "nombre": "DAVINSON SANCHEZ",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL05",
+    "nombre": "YERRY MINA",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL06",
+    "nombre": "DANIEL MUÑOZ",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL07",
+    "nombre": "JOHAN MOJICA",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL08",
+    "nombre": "JHON LUCUMI",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL09",
+    "nombre": "SANTIAGO ARIAS",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL10",
+    "nombre": "JEFFERSON LERMA",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL11",
+    "nombre": "KEVIN CASTAÑO",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL12",
+    "nombre": "RICHARD RIOS",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL13",
+    "nombre": "SELECCION NACIONAL DE COLOMBIA",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL14",
+    "nombre": "JAMES RODRIGUEZ",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL15",
+    "nombre": "JUAN FERNANDO QUINTERO",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL16",
+    "nombre": "JORGE CARRASCAL",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL17",
+    "nombre": "JHON ARIAS",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL18",
+    "nombre": "JHON CORDOBA",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL19",
+    "nombre": "LUIS SUAREZ",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "COL20",
+    "nombre": "LUIS DIAZ",
+    "seccion": "COLOMBIA"
+  },
+  {
+    "id": "ENG 01",
+    "nombre": "SELECCION DE FUTBOL DE INGLATERRA",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 02",
+    "nombre": "JORDAN PICKFORD",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 03",
+    "nombre": "JOHN STONES",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 04",
+    "nombre": "MARC GUEHI",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 05",
+    "nombre": "EZRI KONSA",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 06",
+    "nombre": "TRENT ALEXANDER-ARNOLD",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 07",
+    "nombre": "REECE JAMES",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 08",
+    "nombre": "DAN BURN",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 09",
+    "nombre": "JORDAN HENDERSON",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 10",
+    "nombre": "DECLAN RICE",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 11",
+    "nombre": "JUDE BELLINGHAM",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 12",
+    "nombre": "COLE PALMER",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 13",
+    "nombre": "SELECCION DE FUTBOL DE INGLATERRA",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 14",
+    "nombre": "MORGAN ROGERS",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 15",
+    "nombre": "ANTHONY GORDON",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 16",
+    "nombre": "PHIL FODEN",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 17",
+    "nombre": "BUKAYO SAKA",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 18",
+    "nombre": "HARRY KANE",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 19",
+    "nombre": "MARCUS RASHFORD",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "ENG 20",
+    "nombre": "OLLIE WATKINS",
+    "seccion": "INGLATERRA"
+  },
+  {
+    "id": "CRO01",
+    "nombre": "SELECCION DE FUTBOL DE CROACIA",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO02",
+    "nombre": "DOMINIC LIVAKOVIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO03",
+    "nombre": "DUJE CALETA-CAR",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO04",
+    "nombre": "JOSKO GVARDIOL",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO05",
+    "nombre": "JOSIP STANISIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO06",
+    "nombre": "LUKA VUSKOVIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO07",
+    "nombre": "JOSIP SUTALO",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO08",
+    "nombre": "KRISTIAN JAKIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO09",
+    "nombre": "LUKA MODRIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO10",
+    "nombre": "MATO KOVACIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO11",
+    "nombre": "MARTIN BATURINA",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO12",
+    "nombre": "LOVRO MAJER",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO13",
+    "nombre": "SELECCION DE FUTBOL DE CROACIA",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO14",
+    "nombre": "MARIO PASALIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO15",
+    "nombre": "PETAR SUCIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO16",
+    "nombre": "IVAN PERISIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO17",
+    "nombre": "MARCO PASALIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO18",
+    "nombre": "ANTE BUDIMIR",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO19",
+    "nombre": "ANDREJ KRAMARIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "CRO20",
+    "nombre": "FRANJO IVANOVIC",
+    "seccion": "CROACIA"
+  },
+  {
+    "id": "GHA01",
+    "nombre": "SELECCION NACIONAL DE GHANA",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA02",
+    "nombre": "LAWRENCE ATI ZIGI",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA03",
+    "nombre": "TARIQ LAMPTEY",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA04",
+    "nombre": "MOHAMMED SALISU",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA05",
+    "nombre": "ALIDU SEIDU",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA06",
+    "nombre": "ALEXANDER DJIKU",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA07",
+    "nombre": "GIDEON MENSAH",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA08",
+    "nombre": "CALEB YIRENKYI",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA09",
+    "nombre": "ABDUL ISSAHAKU FATAWU",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA10",
+    "nombre": "THOMAS PARTEY",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA11",
+    "nombre": "SALIS ABDUL SAMED",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA12",
+    "nombre": "KAMALDEEN SULEMANA",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA13",
+    "nombre": "SELECCION NACIONAL DE GHANA",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA14",
+    "nombre": "MOHAMMED KUDUS",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA15",
+    "nombre": "IÑAKI WILLIAMS",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA16",
+    "nombre": "JORDAN AYEW",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA17",
+    "nombre": "ANDRE AYEW",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA18",
+    "nombre": "JOSEPH PAINTSIL",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA19",
+    "nombre": "OSMAN BUKARI",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "GHA20",
+    "nombre": "ANTOINE SEMENYO",
+    "seccion": "GHANA"
+  },
+  {
+    "id": "PAN01",
+    "nombre": "SELECCION NACIONAL DE PANAMA",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN02",
+    "nombre": "ORLANDO MOSQUERA",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN03",
+    "nombre": "LUIS MEJIA",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN04",
+    "nombre": "FIDEL ESCOBAR",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN05",
+    "nombre": "ANDRES ANDRADE",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN06",
+    "nombre": "MICHAEL AMIR MURILLO",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN07",
+    "nombre": "ERIC DAVIS",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN08",
+    "nombre": "JOSE CORDOBA",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN09",
+    "nombre": "CESAR BLACKMAN",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN10",
+    "nombre": "CRISTIAN MARTINEZ",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN11",
+    "nombre": "ANIBAL GODOY",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN12",
+    "nombre": "ADALBERTO CARRASQUILLA",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN13",
+    "nombre": "SELECCION NACIONAL DE PANAMA",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN14",
+    "nombre": "EDGAR BARCENAS",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN15",
+    "nombre": "CARLOS HARVEY",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN16",
+    "nombre": "ISMAEL DIAZ",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN17",
+    "nombre": "JOSE FAJARDO",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN18",
+    "nombre": "CECILIO WATERMAN",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN19",
+    "nombre": "JOSE LUIS RODRIGUEZ",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "PAN20",
+    "nombre": "ALBERTO QUINTERO",
+    "seccion": "PANAMA"
+  },
+  {
+    "id": "ITALIA 1934 FWC9",
+    "nombre": "FWC9",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "BRASIL 1950 FWC10",
+    "nombre": "FWC10",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "SUIZA 1954 FWC11",
+    "nombre": "FWC11",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "CHILE 1962 FWC12",
+    "nombre": "FWC12",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "ALEMANIA 1974 FWC13",
+    "nombre": "FWC13",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "MEXICO 1986 FWC14",
+    "nombre": "FWC14",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "ESTADOS UNIDOS 1994 FWC15",
+    "nombre": "FWC15",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "COREA DEL SUR/JAPON 2002 FWC16",
+    "nombre": "FWC16",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "ALEMANIA 2006 FWC17",
+    "nombre": "FWC17",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "BRASIL 2014 FWC18",
+    "nombre": "FWC18",
+    "seccion": "SECCION 4"
+  },
+  {
+    "id": "QATAR 2022 FWC19",
+    "nombre": "FWC19",
+    "seccion": "SECCION 4"
+  }
+]
